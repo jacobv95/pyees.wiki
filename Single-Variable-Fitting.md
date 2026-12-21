@@ -7,6 +7,9 @@ The package includes a tool to produce fits. The following fits are known
  - Power fit            f(x) = a * b**x + c
  - Exponential fit      f(x) = a * exp(b * x) + c
  - Logistic fit         f(x) = L / (1 + exp(-k * (x - x0)))
+ - Log fit              f(x) = a * ln(x) + b
+ - Gauss fit            f(x) = a * exp(-(x - mu)**2 / (2 * sigma**2)) + c
+ - Sin fit              f(x) = a * sin(w * x + phi) + c
 
 
 The dummy fit will always return a constant function with a value of 1. This "fit" is used to easily plot data.

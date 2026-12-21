@@ -16,5 +16,6 @@ pyees is a python package for uncertainty propagation, unit handling, regression
    - [[Create New Multi Variable Fit]]
  - [[Prop]]
  - [[Solving]]
+ - [[Monte Carlo]]
 
 Runnable examples are found in the [examples folder](https://github.com/jacobv95/pyees/tree/main/examples) of the repository.
